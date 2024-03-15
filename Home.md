@@ -9,3 +9,5 @@
 | mdheading1 | mdheading2 |
 |------------|------------|
 |markdown 1 | markdown 2|
+
+![Alt text here](main/test.png)

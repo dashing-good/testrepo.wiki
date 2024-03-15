@@ -10,4 +10,4 @@
 |------------|------------|
 |markdown 1 | markdown 2|
 
-![Alt text here](main/test.png)
+![Alt text here](main/test.svg)
